@@ -35,6 +35,9 @@
 [submodule "rgen"]
 	path = rgen
 	url = https://github.com/coatless-rpkg/rgen
+[submodule "sbom"]
+	path = sbom
+	url = https://github.com/coatless-rpkg/sbom
 [submodule "searcher"]
 	path = searcher
 	url = https://github.com/coatless-rpkg/searcher
